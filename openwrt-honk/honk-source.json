@@ -1,12 +1,12 @@
 {
   "format": 1,
   "upstream": "https://github.com/kenzok8/openwrt-honk.git",
-  "upstream_release": "v2026.11.26",
-  "source_tag": "source-45789344596",
-  "wrapper_commit": "2bfaed128096695dab1b4cb8bd2f700e0e9912e8",
+  "upstream_release": "v2026.11.28",
+  "source_tag": "source-46124989576",
+  "wrapper_commit": "c2329a1181099984b8e1cc98d0b88668ce159a40",
   "mirror_repository": "https://github.com/hellomrli/my-openwrt-packages.git",
-  "mirror_release": "honk-source-45789344596",
-  "release_url": "https://github.com/hellomrli/my-openwrt-packages/releases/download/honk-source-45789344596",
+  "mirror_release": "honk-source-46124989576",
+  "release_url": "https://github.com/hellomrli/my-openwrt-packages/releases/download/honk-source-46124989576",
   "core": {
     "repository": "https://github.com/daeuniverse/honk.git",
     "commit": "f7415d0ac505e330cf22bda562719d396e6b9a26",
@@ -35,9 +35,9 @@
       "size": 13128567
     },
     "doona": {
-      "name": "doona-0ed10b68-2225c5fbd9a3.tar.gz",
-      "sha256": "2225c5fbd9a3c7e6b8e900a41b03e2bede9093f12a3193441fa68cc4b29326a9",
-      "size": 1353447
+      "name": "doona-776d7f2b-0a44d3d721ad.tar.gz",
+      "sha256": "0a44d3d721ad052693b2a2054e1735ecbc61cc4efa0940fa9216d8d6ac089849",
+      "size": 1354019
     }
   }
 }
