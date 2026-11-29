@@ -1,6 +1,6 @@
 # Synced Sources
 
-Last sync: `2026-11-28 20:18:12 UTC`
+Last sync: `2026-11-29 07:41:04 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
@@ -16,8 +16,8 @@ Last sync: `2026-11-28 20:18:12 UTC`
 | luci-app-smartdns | `luci-app-smartdns` | `master` | `8f0c70281189fbdc1cd102bc134c1f6cac3a4640` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `a7942fbbc78a482c32b71bfee659d2327570ea33` | https://github.com/sbwml/packages_lang_golang.git |
 | openwrt-honk | `openwrt-honk` | `v2026.11.28` | `c2329a1181099984b8e1cc98d0b88668ce159a40` | https://github.com/kenzok8/openwrt-honk.git |
-| gxmobile-scan | `gxmobile-scan` | `main` | `81088f8b8e1ca2f226c88c57ee390461e6032e1d` | https://github.com/hellomrli/my-ImmortalWrt.git |
-| luci-app-gxmobile | `luci-app-gxmobile` | `main` | `81088f8b8e1ca2f226c88c57ee390461e6032e1d` | https://github.com/hellomrli/my-ImmortalWrt.git |
+| gxmobile-scan | `gxmobile-scan` | `main` | `a21ae9696a1ac61b0316ca86f693631879619fca` | https://github.com/hellomrli/my-ImmortalWrt.git |
+| luci-app-gxmobile | `luci-app-gxmobile` | `main` | `a21ae9696a1ac61b0316ca86f693631879619fca` | https://github.com/hellomrli/my-ImmortalWrt.git |
 
 Overridden after sync (see `overrides/README.md`):
 
