@@ -1,13 +1,13 @@
 # Synced Sources
 
-Last sync: `2026-12-03 07:47:37 UTC`
+Last sync: `2026-12-04 08:01:43 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
 | luci-app-lucky | `luci-app-lucky` | `main` | `b07f65c28bb5fa3da1fea4b8af5ce24a1488e79a` | https://github.com/gdy666/luci-app-lucky.git |
 | luci-app-watchdog | `luci-app-watchdog` | `main` | `4c0ad625c7385c20e53aca9bcb78fa4ba518991c` | https://github.com/sirpdboy/luci-app-watchdog.git |
 | OpenClash | `openclash` | `master` | `e553e82e01c697aefbe1555261a503f425e00ccd` | https://github.com/vernesong/OpenClash.git |
-| openwrt-daede | `openwrt-daede` | `main` | `cb08e7d2fe6a7709e1352308b2140324bead1fa5` | https://github.com/kenzok8/openwrt-daede.git |
+| openwrt-daede | `openwrt-daede` | `main` | `a3f39aefa3160acdc0dfbbee950cb91c7b072839` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
 | openwrt-passwall | `openwrt-passwall` | `main` | `74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
@@ -15,7 +15,7 @@ Last sync: `2026-12-03 07:47:37 UTC`
 | luci-app-vlmcsd | `luci-app-vlmcsd` | `master` | `530a6ee0f07522c9540dc09c7559f0486c4c4288` | https://github.com/mchome/luci-app-vlmcsd.git |
 | luci-app-smartdns | `luci-app-smartdns` | `master` | `8f0c70281189fbdc1cd102bc134c1f6cac3a4640` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `a7942fbbc78a482c32b71bfee659d2327570ea33` | https://github.com/sbwml/packages_lang_golang.git |
-| openwrt-honk | `openwrt-honk` | `v2026.12.01.1` | `a7e5f7a97aa20586e328a5291fc832a2e637cf6e` | https://github.com/kenzok8/openwrt-honk.git |
+| openwrt-honk | `openwrt-honk` | `v2026.12.04.2` | `c0e7bbe7b3cc6babf2cf4207f2dff8374ef47849` | https://github.com/kenzok8/openwrt-honk.git |
 | gxmobile-scan | `gxmobile-scan` | `main` | `8b22013417ca2a5c76a93b52efbbcf8337ee60fe` | https://github.com/hellomrli/my-ImmortalWrt.git |
 | luci-app-gxmobile | `luci-app-gxmobile` | `main` | `8b22013417ca2a5c76a93b52efbbcf8337ee60fe` | https://github.com/hellomrli/my-ImmortalWrt.git |
 
