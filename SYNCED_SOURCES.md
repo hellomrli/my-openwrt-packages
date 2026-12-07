@@ -1,13 +1,13 @@
 # Synced Sources
 
-Last sync: `2026-12-04 20:58:55 UTC`
+Last sync: `2026-12-07 08:32:54 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
 | luci-app-lucky | `luci-app-lucky` | `main` | `b07f65c28bb5fa3da1fea4b8af5ce24a1488e79a` | https://github.com/gdy666/luci-app-lucky.git |
 | luci-app-watchdog | `luci-app-watchdog` | `main` | `4c0ad625c7385c20e53aca9bcb78fa4ba518991c` | https://github.com/sirpdboy/luci-app-watchdog.git |
 | OpenClash | `openclash` | `master` | `e553e82e01c697aefbe1555261a503f425e00ccd` | https://github.com/vernesong/OpenClash.git |
-| openwrt-daede | `openwrt-daede` | `main` | `a3f39aefa3160acdc0dfbbee950cb91c7b072839` | https://github.com/kenzok8/openwrt-daede.git |
+| openwrt-daede | `openwrt-daede` | `main` | `d41cccd1e0978ae73e6b1b2a398097185de33227` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
 | openwrt-passwall | `openwrt-passwall` | `main` | `74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
