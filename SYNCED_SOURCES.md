@@ -1,6 +1,6 @@
 # Synced Sources
 
-Last sync: `2026-12-13 04:39:43 UTC`
+Last sync: `2026-12-13 21:55:40 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
@@ -10,12 +10,12 @@ Last sync: `2026-12-13 04:39:43 UTC`
 | openwrt-daede | `openwrt-daede` | `main` | `620cea519ac046be0655bc1d9fb7c46fa9711e64` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
-| openwrt-passwall | `openwrt-passwall` | `main` | `743a3666d98ea072a5777a4202301511dbdb0d4f` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
-| openwrt-passwall2 | `openwrt-passwall2` | `main` | `ff44db70d5d3460a1f65fc75be0ab640024aaeab` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
+| openwrt-passwall | `openwrt-passwall` | `main` | `e4b4564e867e170708c122ab21481b4966401afd` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
+| openwrt-passwall2 | `openwrt-passwall2` | `main` | `f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
 | luci-app-vlmcsd | `luci-app-vlmcsd` | `master` | `530a6ee0f07522c9540dc09c7559f0486c4c4288` | https://github.com/mchome/luci-app-vlmcsd.git |
 | luci-app-smartdns | `luci-app-smartdns` | `master` | `8f0c70281189fbdc1cd102bc134c1f6cac3a4640` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `f6dc3b9748b0ed1ed38933f913e1516e187868d2` | https://github.com/sbwml/packages_lang_golang.git |
-| openwrt-honk | `openwrt-honk` | `v2026.12.04.3` | `88fae30f1ff3e310eeb03f49551e2b5c3b0f7e98` | https://github.com/kenzok8/openwrt-honk.git |
+| openwrt-honk | `openwrt-honk` | `v2026.12.04.4` | `8fbcf0317dfcb56270281523196eb6b7f3d6897c` | https://github.com/kenzok8/openwrt-honk.git |
 | gxmobile-scan | `gxmobile-scan` | `main` | `42b6810f380dea606be6982cb4edb457e442963a` | https://github.com/hellomrli/my-ImmortalWrt.git |
 | luci-app-gxmobile | `luci-app-gxmobile` | `main` | `42b6810f380dea606be6982cb4edb457e442963a` | https://github.com/hellomrli/my-ImmortalWrt.git |
 
