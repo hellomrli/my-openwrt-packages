@@ -1,9 +1,9 @@
 {
   "format": 1,
   "upstream": "https://github.com/kenzok8/openwrt-honk.git",
-  "upstream_release": "v2026.12.04.6",
+  "upstream_release": "v2026.12.04.7",
   "source_tag": "source-46124989576",
-  "wrapper_commit": "ef86bcb33cfb32fdc82f1735c5dfe8a9d63398eb",
+  "wrapper_commit": "a4fd73e809b80aa62d282f59f403761581b85854",
   "mirror_repository": "https://github.com/hellomrli/my-openwrt-packages.git",
   "mirror_release": "honk-source-46124989576",
   "release_url": "https://github.com/hellomrli/my-openwrt-packages/releases/download/honk-source-46124989576",
