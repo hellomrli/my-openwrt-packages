@@ -1,43 +1,37 @@
 {
   "format": 1,
   "upstream": "https://github.com/kenzok8/openwrt-honk.git",
-  "upstream_release": "v2026.12.04.8",
-  "source_tag": "source-46124989576",
-  "wrapper_commit": "ee33da39e48c28a757c81d0043cc8b51758ae2b0",
+  "upstream_release": "v2026.12.24.1",
+  "source_tag": "source-51541280049",
+  "wrapper_commit": "cc523f574ad42a40342e1d05905c3a33ae2fb0ff",
   "mirror_repository": "https://github.com/hellomrli/my-openwrt-packages.git",
-  "mirror_release": "honk-source-46124989576",
-  "release_url": "https://github.com/hellomrli/my-openwrt-packages/releases/download/honk-source-46124989576",
+  "mirror_release": "honk-source-51541280049",
+  "release_url": "https://github.com/hellomrli/my-openwrt-packages/releases/download/honk-source-51541280049",
   "core": {
     "repository": "https://github.com/daeuniverse/honk.git",
-    "commit": "f7415d0ac505e330cf22bda562719d396e6b9a26",
+    "commit": "a0d602b353ab565babcc724d18dbaa9d49783c53",
     "version": "0.1.0",
     "features": "clash-api,ebpf,rprx,native-api",
     "architectures": [
       "x86_64",
-      "aarch64",
-      "armv7"
+      "aarch64"
     ]
   },
   "assets": {
     "honk_x86_64": {
-      "name": "honk-core-f7415d0ac505e330cf22bda562719d396e6b9a26-x86_64.tar.gz",
-      "sha256": "4993f719bddfcb4974168101b0ce6276b47d6245e382bdbcd49b27b6b77eb852",
-      "size": 13517070
+      "name": "honk-core-a0d602b353ab565babcc724d18dbaa9d49783c53-x86_64.tar.gz",
+      "sha256": "013e76c80aea04d64b90c87033d776b35abbf149b9097f955893970f0227f0f2",
+      "size": 20269182
     },
     "honk_aarch64": {
-      "name": "honk-core-f7415d0ac505e330cf22bda562719d396e6b9a26-aarch64.tar.gz",
-      "sha256": "03dc59e590f55a5758b7e4af900e2bf3ef3e2f3146aa93bba6c63c448750c584",
-      "size": 12753362
-    },
-    "honk_armv7": {
-      "name": "honk-core-f7415d0ac505e330cf22bda562719d396e6b9a26-armv7.tar.gz",
-      "sha256": "699907e905759e96ee91ae2adc4eaefab1e72ee731236a0e932e26e861e7b17c",
-      "size": 13128567
+      "name": "honk-core-a0d602b353ab565babcc724d18dbaa9d49783c53-aarch64.tar.gz",
+      "sha256": "3e67c037f113874217b2d21e679b8ce09e8c9d53cc0839b142106bcaaf4cb282",
+      "size": 18846214
     },
     "doona": {
-      "name": "doona-776d7f2b-0a44d3d721ad.tar.gz",
-      "sha256": "0a44d3d721ad052693b2a2054e1735ecbc61cc4efa0940fa9216d8d6ac089849",
-      "size": 1354019
+      "name": "doona-d3caa943-0e88a9d58333.tar.gz",
+      "sha256": "0e88a9d583339e33afcf725eef17de7d10c2cb74fe8aff69b1e42b7875663394",
+      "size": 1438189
     }
   }
 }

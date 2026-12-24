@@ -1,17 +1,16 @@
 {
   "core": {
     "repository": "https://github.com/daeuniverse/honk.git",
-    "commit": "f7415d0ac505e330cf22bda562719d396e6b9a26",
+    "commit": "a0d602b353ab565babcc724d18dbaa9d49783c53",
     "version": "0.1.0",
     "lane": "stable",
     "features": "clash-api,ebpf,rprx,native-api",
     "architectures": [
       "x86_64",
-      "aarch64",
-      "armv7"
+      "aarch64"
     ],
-    "configuration_patch_sha256": "8ae263b0e3bbc97274a764a999af5bf1eff32c09219a4ef2dfd5da087d69001b",
-    "builder_sha256": "f3a9e2e38ffc71fa3b39e06d44f5f00cd96a0eb146375e670f67b38163ea5b43"
+    "configuration_patch_sha256": "8a44b823c5428e5c270093a3ab9be5ab33287ce37f8a937c8752b05fd1ece70a",
+    "builder_sha256": "d0340b3a026cb097d192cc8658a31dae96fac81e2f515e630e5eba7e8092ec33"
   },
   "bpf_linker": {
     "release_version": "0.11.0",
