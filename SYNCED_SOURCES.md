@@ -1,6 +1,6 @@
 # Synced Sources
 
-Last sync: `2026-12-27 05:59:00 UTC`
+Last sync: `2026-12-27 13:37:01 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
@@ -10,10 +10,10 @@ Last sync: `2026-12-27 05:59:00 UTC`
 | openwrt-daede | `openwrt-daede` | `main` | `75fa363da809c3b6b74a02f8a2d1abca2d4758c3` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
-| openwrt-passwall | `openwrt-passwall` | `main` | `9e20a2ea452267014146b340739cd0347a91fffe` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
-| openwrt-passwall2 | `openwrt-passwall2` | `main` | `f0c9c011643cd854702e3b910896d04212f5be27` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
+| openwrt-passwall | `openwrt-passwall` | `main` | `b1c329fd08f1fdb6e2779d9a50b19a17468624d5` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
+| openwrt-passwall2 | `openwrt-passwall2` | `main` | `c3e93431b6f9c93bfa37c8334b4a4573e84e85f6` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
 | luci-app-vlmcsd | `luci-app-vlmcsd` | `master` | `530a6ee0f07522c9540dc09c7559f0486c4c4288` | https://github.com/mchome/luci-app-vlmcsd.git |
-| luci-app-smartdns | `luci-app-smartdns` | `master` | `b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555` | https://github.com/pymumu/luci-app-smartdns.git |
+| luci-app-smartdns | `luci-app-smartdns` | `master` | `3dd0be657962dcc41b05e5ff04a0963e664aba86` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `f6dc3b9748b0ed1ed38933f913e1516e187868d2` | https://github.com/sbwml/packages_lang_golang.git |
 | openwrt-honk | `openwrt-honk` | `v2026.12.24.1` | `cc523f574ad42a40342e1d05905c3a33ae2fb0ff` | https://github.com/kenzok8/openwrt-honk.git |
 | gxmobile-scan | `gxmobile-scan` | `main` | `c3ad18a173d8883de3f7e0b2a9559b04ecfc8532` | https://github.com/hellomrli/my-ImmortalWrt.git |
