@@ -1,19 +1,19 @@
 # Synced Sources
 
-Last sync: `2026-12-27 22:27:24 UTC`
+Last sync: `2026-12-28 06:55:23 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
 | luci-app-lucky | `luci-app-lucky` | `main` | `6a45642e369c70d8eb4ecb7aba092e2787d42dfb` | https://github.com/gdy666/luci-app-lucky.git |
 | luci-app-watchdog | `luci-app-watchdog` | `main` | `4c0ad625c7385c20e53aca9bcb78fa4ba518991c` | https://github.com/sirpdboy/luci-app-watchdog.git |
 | OpenClash | `openclash` | `master` | `e553e82e01c697aefbe1555261a503f425e00ccd` | https://github.com/vernesong/OpenClash.git |
-| openwrt-daede | `openwrt-daede` | `main` | `75fa363da809c3b6b74a02f8a2d1abca2d4758c3` | https://github.com/kenzok8/openwrt-daede.git |
+| openwrt-daede | `openwrt-daede` | `main` | `25cf9906ddca3b49a77df1285cadff6561d2ace6` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
-| openwrt-passwall | `openwrt-passwall` | `main` | `7a5a287980a334741cd4204022b9b18bbd5a7442` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
+| openwrt-passwall | `openwrt-passwall` | `main` | `c0825ddff5b2480e91279aaa539f933fba4ab3e3` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
 | openwrt-passwall2 | `openwrt-passwall2` | `main` | `2be9b99f68e5f749c80847e3bbc06e95a6826b24` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
 | luci-app-vlmcsd | `luci-app-vlmcsd` | `master` | `530a6ee0f07522c9540dc09c7559f0486c4c4288` | https://github.com/mchome/luci-app-vlmcsd.git |
-| luci-app-smartdns | `luci-app-smartdns` | `master` | `3dd0be657962dcc41b05e5ff04a0963e664aba86` | https://github.com/pymumu/luci-app-smartdns.git |
+| luci-app-smartdns | `luci-app-smartdns` | `master` | `02f7a44dee9521edc660005e27b35a8e8ec55325` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `f6dc3b9748b0ed1ed38933f913e1516e187868d2` | https://github.com/sbwml/packages_lang_golang.git |
 | openwrt-honk | `openwrt-honk` | `v2026.12.24.1` | `cc523f574ad42a40342e1d05905c3a33ae2fb0ff` | https://github.com/kenzok8/openwrt-honk.git |
 | gxmobile-scan | `gxmobile-scan` | `main` | `c3ad18a173d8883de3f7e0b2a9559b04ecfc8532` | https://github.com/hellomrli/my-ImmortalWrt.git |
