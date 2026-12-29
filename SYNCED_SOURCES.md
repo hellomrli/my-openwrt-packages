@@ -1,6 +1,6 @@
 # Synced Sources
 
-Last sync: `2026-12-29 07:22:56 UTC`
+Last sync: `2026-12-29 20:08:27 UTC`
 
 | Package | Path | Branch | Commit | Upstream |
 |---------|------|--------|--------|----------|
@@ -10,8 +10,8 @@ Last sync: `2026-12-29 07:22:56 UTC`
 | openwrt-daede | `openwrt-daede` | `main` | `25cf9906ddca3b49a77df1285cadff6561d2ace6` | https://github.com/kenzok8/openwrt-daede.git |
 | luci-app-adguardhome | `luci-app-adguardhome` | `master` | `37fdf502b99328b37c9ef4c4387f069f67253f85` | https://github.com/rufengsuixing/luci-app-adguardhome.git |
 | luci-app-mosdns | `luci-app-mosdns` | `v5` | `a8a6caffe04167dbb17407a63463eb4ce7243873` | https://github.com/sbwml/luci-app-mosdns.git |
-| openwrt-passwall | `openwrt-passwall` | `main` | `1d248b9247e73462f8d692c3e2b812e9f0d9cf27` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
-| openwrt-passwall2 | `openwrt-passwall2` | `main` | `b24099c6285144ab0d09e6d8f7696d61a911f790` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
+| openwrt-passwall | `openwrt-passwall` | `main` | `0a520028e8e6a7927bfb5414b47a71b17f5fdd53` | https://github.com/Openwrt-Passwall/openwrt-passwall.git |
+| openwrt-passwall2 | `openwrt-passwall2` | `main` | `e5da063cd6502ccbf17dd69db0f32bfb992d350c` | https://github.com/Openwrt-Passwall/openwrt-passwall2.git |
 | luci-app-vlmcsd | `luci-app-vlmcsd` | `master` | `530a6ee0f07522c9540dc09c7559f0486c4c4288` | https://github.com/mchome/luci-app-vlmcsd.git |
 | luci-app-smartdns | `luci-app-smartdns` | `master` | `84924acb190b1c4f5d79ed23884f12d76cd7a120` | https://github.com/pymumu/luci-app-smartdns.git |
 | golang | `golang` | `27.x` | `f6dc3b9748b0ed1ed38933f913e1516e187868d2` | https://github.com/sbwml/packages_lang_golang.git |
